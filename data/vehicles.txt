@@ -1,0 +1,4 @@
+V001|ABC-1234|Toyota Corolla 2020|White|C001
+V002|XYZ-7788|Hyundai Elantra 2019|Silver|C001
+V003|QWE-4455|Kia Sportage 2021|Black|C002
+V004|LMN-9080|Nissan Sunny 2018|Blue|C003

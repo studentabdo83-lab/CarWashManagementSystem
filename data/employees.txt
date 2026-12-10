@@ -1,0 +1,2 @@
+E001|Mona Hassan|01000000002|Senior wash technician|U002
+E002|Kareem Adel|01000000003|Detailing specialist|U003

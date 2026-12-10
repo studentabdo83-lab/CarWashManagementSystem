@@ -1,0 +1,4 @@
+P001|Basic Wash|Exterior hand wash, wheels and windows|100.0|20
+P002|Interior Cleaning|Vacuum, dashboard, seats and mats|150.0|35
+P003|Full Detailing|Full inside and outside detail with wax|400.0|90
+P004|Engine Wash|Steam clean of the engine bay|200.0|45

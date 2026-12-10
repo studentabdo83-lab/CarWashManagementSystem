@@ -1,0 +1,3 @@
+C001|Ahmed Samir|01111111111|ahmed.samir@example.com
+C002|Nour Ibrahim|01122222222|nour.ibrahim@example.com
+C003|Hassan Mostafa|01133333333|hassan.mostafa@example.com

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="CarWashManagementSystem-impl" default="default" basedir="..">
+    <property file="nbproject/project.properties"/>
+
+    <target name="init">
+        <mkdir dir="${build.classes.dir}"/>
+        <mkdir dir="${dist.dir}"/>
+    </target>
+
+    <target name="deps"/>
+
+    <target name="compile" depends="init,deps">
+        <javac srcdir="${src.dir}" destdir="${build.classes.dir}" source="${javac.source}"
+               target="${javac.target}" encoding="${source.encoding}" debug="true"
+               includeantruntime="false" deprecation="${javac.deprecation}">
+            <classpath path="${javac.classpath}"/>
+        </javac>
+        <copy todir="${build.classes.dir}" failonerror="false" quiet="true">
+            <fileset dir="${src.dir}" excludes="**/*.java"/>
+        </copy>
+    </target>
+
+    <target name="jar" depends="compile">
+        <jar destfile="${dist.jar}" basedir="${build.classes.dir}" compress="${jar.compress}">
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="run" depends="jar">
+        <java jar="${dist.jar}" fork="true" dir="${basedir}"/>
+    </target>
+
+    <target name="debug" depends="jar">
+        <java jar="${dist.jar}" fork="true" dir="${basedir}">
+            <jvmarg value="-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005"/>
+        </java>
+    </target>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+
+    <target name="javadoc" depends="compile">
+        <mkdir dir="${dist.javadoc.dir}"/>
+        <javadoc destdir="${dist.javadoc.dir}" sourcepath="${src.dir}" encoding="${source.encoding}"
+                 author="${javadoc.author}" version="${javadoc.version}" use="${javadoc.use}"
+                 windowtitle="${javadoc.windowtitle}" private="${javadoc.private}">
+            <classpath path="${javac.classpath}"/>
+        </javadoc>
+    </target>
+
+    <target name="test" depends="compile"/>
+
+    <target name="default" depends="jar"/>
+</project>

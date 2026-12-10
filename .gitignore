@@ -1,0 +1,13 @@
+# NetBeans
+build/
+dist/
+nbproject/private/
+
+# compiled classes
+*.class
+*.jar
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
